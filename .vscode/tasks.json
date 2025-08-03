@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Plugin",
+      "type": "shell",
+      "command": "dotnet build",
+      "group": "build"
+    },
+    {
+      "label": "Run Game",
+      "type": "process",
+      "command": "F:\\SteamLibrary\\steamapps\\common\\ZOOM Demo\\ZOOM.exe",
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "dedicated"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
